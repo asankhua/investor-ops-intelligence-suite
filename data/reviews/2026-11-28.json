@@ -1,0 +1,902 @@
+[
+  {
+    "reviewId": "c080b869-0348-4ff0-b145-197c398b5ed7",
+    "rating": 1,
+    "text": "bahut hi ghatiya sarvice hai is indmony jisko bhi us dollar stock market share lena ho to ye na le kyuki goan walo ke nahi hai ye aap aur iske jo agent hai vkyc karne wale wo bhi bahut atitude mai rahte hai theek se bat bhi nahi karte aur reject kar dete hai ki pin galat kanhi kuch galat hai to goan walo ko meri salah hai ye aap na chalye vaise bhi asli wala us dollar stock market share nahi uska maza hi alag hai lekin indmony ki bahut ghatiya sarvice hai",
+    "date": "2026-11-27T13:25:24",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "5afb7571-0e01-41cc-9cc3-7a544122856a",
+    "rating": 5,
+    "text": "good",
+    "date": "2026-11-27T07:46:00",
+    "userName": "[REDACTED]",
+    "appVersion": "10.0.3",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "57610d15-136b-4ab9-94c5-88fbdf967d3b",
+    "rating": 5,
+    "text": "very friendly and good to invest",
+    "date": "2026-11-27T07:24:41",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "1782b0a8-4b3b-4259-8abc-22c69dd5ee74",
+    "rating": 2,
+    "text": "Difficult to withdraw money. Not trustworthy. Very fast to convert Rs to dollar to capture money but withdrawal they have all excuses. Too greedy. Need to look at the app which keeps your money on your name even in the US. Collecting people's money and keeping it in their name and not allow to withdraw",
+    "date": "2026-11-27T07:22:08",
+    "userName": "[REDACTED]",
+    "appVersion": "10.0.3",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "1828a76a-cb30-446c-bc0e-f45dfc2a6780",
+    "rating": 3,
+    "text": "App runs a little slow on Motorola G97 handset. Also the kill switch once enabled should be allowed to be disabled only once per day. In this app, the kill switch can be disabled any number of times during the day which defeats purpose of having a kill switch!",
+    "date": "2026-11-27T04:56:51",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "ec31a78d-688b-4801-a108-ccd8190ec83e",
+    "rating": 5,
+    "text": "very nice \u263a\ufe0f",
+    "date": "2026-11-27T01:50:14",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.88",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "07858109-f073-475e-b422-c806631a3b94",
+    "rating": 4,
+    "text": "app getting excellent day by day , but facing a problem PUT CALL Ratio(PCR) missing from Option Chain. please retain it immediately",
+    "date": "2026-11-26T18:15:06",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "d3cd4807-676b-4839-841d-f8f8283ab429",
+    "rating": 1,
+    "text": "phaltu app",
+    "date": "2026-11-26T17:45:33",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "edd46a99-a250-434e-969e-558288cdca32",
+    "rating": 5,
+    "text": "good app for us stock market",
+    "date": "2026-11-26T15:52:18",
+    "userName": "[REDACTED]",
+    "appVersion": "10.0.3",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "527c654b-7794-4f2e-87c7-2b801c7d37e3",
+    "rating": 5,
+    "text": "exelent veri good",
+    "date": "2026-11-26T09:34:21",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.7",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "e3694481-cc39-4979-955e-23fa69a2c69f",
+    "rating": 4,
+    "text": "Indmoney is a good app that's all I can say. But optimize the mutual fund search options i can't find all the categories easily need to search it manually.",
+    "date": "2026-11-26T07:47:10",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "b8e7fff6-8f52-4e23-b1ba-8e565b4f4be5",
+    "rating": 5,
+    "text": "good",
+    "date": "2026-11-26T04:38:26",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "408088d0-e6cb-46a3-a5b0-51f8bd4fe424",
+    "rating": 1,
+    "text": "your application doesn't work properly solve the problem",
+    "date": "2026-11-26T04:07:54",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "6335ff59-64a8-431c-a410-e08cb07a7796",
+    "rating": 1,
+    "text": "The latest update has downgraded the Option Chain experience. The previous interface displayed PCR directional arrows (\u2b06\ufe0f\u2b06\ufe0f, \u2b06\ufe0f\u2b07\ufe0f) alongside visual OI bars, helping traders quickly track changing strike-wise market sentiment. These useful analytical indicators are now missing. Why remove functionality that active traders relied on? Please restore the previous PCR arrows, visual OI indicators and analytical layout, or introduce a Classic Option Chain mode. An update should improve the trading",
+    "date": "2026-11-26T04:07:49",
+    "userName": "[REDACTED]",
+    "appVersion": "7.8.2",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "52a8c64d-6e3d-4467-8261-151e59246702",
+    "rating": 4,
+    "text": "good",
+    "date": "2026-11-26T01:15:38",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.8",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "8d6f7a44-405e-4b8e-aec2-d7afc9de000c",
+    "rating": 5,
+    "text": "very useful",
+    "date": "2026-11-26T00:00:06",
+    "userName": "[REDACTED]",
+    "appVersion": "9.5.2",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "e2ace858-d480-4277-bed7-21d2e51729a5",
+    "rating": 5,
+    "text": "good\ud83d\udc4d",
+    "date": "2026-11-25T22:56:08",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "a9b0d488-67a0-4d5f-af01-3be9217c8b3f",
+    "rating": 5,
+    "text": "Although I experienced a few problems and lost some of my previous data, I was pleasantly surprised when the INDmoney support team contacted me after reviewing my feedback. They listened to my concerns and helped resolve the issue. My 5-star rating is mainly because of their excellent follow-up, commitment, and dedication to addressing customer problems. I truly appreciate their efforts and willingness to provide proper assistance.",
+    "date": "2026-11-25T11:14:41",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "2428aac2-493f-4f66-9d55-3b4e612a3762",
+    "rating": 5,
+    "text": "The issues I had were resolved quickly and support team is amazing. Overall a great app, keep up doing good work.",
+    "date": "2026-11-25T10:35:35",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "41481887-5842-4f58-bb3d-d55d8c92801e",
+    "rating": 5,
+    "text": "excellent",
+    "date": "2026-11-25T09:03:00",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "ed92af8c-d2cc-4896-a85e-47dd02c56bd2",
+    "rating": 5,
+    "text": "Best app",
+    "date": "2026-11-25T07:53:15",
+    "userName": "[REDACTED]",
+    "appVersion": "9.4.1",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "1e67486f-3df8-4122-8e0a-991822dd3df6",
+    "rating": 1,
+    "text": "what a garbage app, you need to make a video call with federal bank agents before investing on US stocks , agents keep asking same things and making things complicated for beginners.",
+    "date": "2026-11-25T07:00:30",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "7b243b99-24fb-45aa-ac3b-3f24c405108d",
+    "rating": 5,
+    "text": "pleasured \ud83d\udcb8\ud83d\ude1c",
+    "date": "2026-11-25T05:11:48",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.84",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "e146b90f-6059-43fc-a55a-ef29919a9cca",
+    "rating": 5,
+    "text": "nice",
+    "date": "2026-11-25T04:14:06",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "eeb43e5f-cb10-47ee-9c96-d85fefefd43f",
+    "rating": 5,
+    "text": "good app",
+    "date": "2026-11-25T00:44:24",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "54903ea3-d977-4296-8748-0ba0659f8079",
+    "rating": 5,
+    "text": "best investment",
+    "date": "2026-11-24T18:03:59",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "0cf0a177-b21c-4e13-9cf6-e3b578d4fc82",
+    "rating": 5,
+    "text": "Best app",
+    "date": "2026-11-24T12:09:38",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "3b71d981-8d49-4f27-9308-9bbeb42ed350",
+    "rating": 5,
+    "text": "INDmoney offers a decent interface, but active traders need more advanced tools. Adding a dedicated Scalping Mode with live price updates, detailed charts, one-tap Buy/Sell, quick order execution, stop-loss and target options, and real-time P&L tracking would be valuable. A smoother and customizable setup could make the platform more practical for intraday traders and scalpers. I hope the developers consider bringing these features in future updates.",
+    "date": "2026-11-24T11:45:07",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "f436b6fa-bda4-47ba-b7e2-136537f4c070",
+    "rating": 5,
+    "text": "what a outstanding plateform ,thank you so much",
+    "date": "2026-11-24T08:43:58",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "537517a6-af95-49b7-8393-7ba76106e19f",
+    "rating": 5,
+    "text": "I really enjoy using this app, but the frequent syncing used to make even basic activities frustrating\ud83d\udcae. Whenever I opened the app, started or stopped an entry, or made an edit, synchronization could interrupt everything and leave the screen unresponsive. Stopping an entry was particularly annoying because it sometimes took several extra seconds, which were added to the recorded time. Thankfully, the app feels much faster now, downloads are quicker, and overall stability has improved.",
+    "date": "2026-11-24T05:59:20",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "89c9adf3-7718-436a-970e-77d854085989",
+    "rating": 5,
+    "text": "good",
+    "date": "2026-11-24T05:50:55",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "dab9d8a6-82b2-48bf-97da-491d7fe33141",
+    "rating": 5,
+    "text": "okk",
+    "date": "2026-11-24T01:36:56",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "55dc120b-08a6-4e02-a47b-a0b1a24e9dbf",
+    "rating": 5,
+    "text": "good service",
+    "date": "2026-11-23T17:30:33",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "45310207-c9c2-431d-8352-48ec4531fba6",
+    "rating": 4,
+    "text": "good",
+    "date": "2026-11-23T14:15:55",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.88",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "65a37556-1c7f-4a07-afa4-205ee8b20ef6",
+    "rating": 5,
+    "text": "nice",
+    "date": "2026-11-23T13:59:56",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "48276da5-7264-4469-bc73-aea32fe85ca1",
+    "rating": 3,
+    "text": "in last update PCR missing from Option Chain",
+    "date": "2026-11-23T12:30:03",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "b41b7fe1-0c67-49db-9e05-6e8d27c52e77",
+    "rating": 1,
+    "text": "App keeps on hanging when I wanted to create a new account.",
+    "date": "2026-11-23T12:14:35",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "b423d23c-6e99-4527-a00d-e78d164930d1",
+    "rating": 4,
+    "text": "very best work",
+    "date": "2026-11-23T09:09:52",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "d93df4f2-3842-426c-bdc0-f47a0706a240",
+    "rating": 2,
+    "text": "v poor backend and customer service. unable to sort out a notification issue for over 3 weeks",
+    "date": "2026-11-23T09:04:16",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "5dafdb24-4aad-4e5e-8960-d098c493a1fc",
+    "rating": 5,
+    "text": "good",
+    "date": "2026-11-23T08:50:23",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.92",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "4daeba5d-6b6c-4218-8b70-b1c677bacd03",
+    "rating": 5,
+    "text": "I have successfully set up my INDmoney investment account, and the overall experience was excellent. I would like to extend a special thanks to Mr. Rishab for his timely support and clear guidance, which made the entire process smooth, efficient, and accurate. I truly appreciate his assistance.",
+    "date": "2026-11-23T06:55:16",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "bac8fe92-6b01-49ab-97da-d35f1543fc3d",
+    "rating": 1,
+    "text": "upi is not working in app please resolve upi problem",
+    "date": "2026-11-23T06:20:36",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "aaa2cc27-ffaa-439a-87a7-1e04f7d2e33d",
+    "rating": 5,
+    "text": "wonderful app and support.",
+    "date": "2026-11-23T06:08:45",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "fc231f7b-ad4d-4ebc-9694-af5eced1ff27",
+    "rating": 2,
+    "text": "The new dual chart features integrated in charts is not working properly and causing the app to lag. The previous chart terminal layout before the was good and more smooth to handle, this one is lagging a lot",
+    "date": "2026-11-23T05:46:30",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "2c8b6a83-18ef-4987-9c40-e1b4ba75ac1a",
+    "rating": 4,
+    "text": "very smooth app. Eze to operate",
+    "date": "2026-11-23T05:45:16",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "10c13a9f-24ac-4628-83e2-24f64c61d335",
+    "rating": 5,
+    "text": "love it \ud83d\ude00",
+    "date": "2026-11-23T05:39:11",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "620e951d-70cc-4738-82b1-21872b1f0013",
+    "rating": 4,
+    "text": "good App",
+    "date": "2026-11-22T19:10:06",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "cda23747-0c85-4071-8f21-7b820d468612",
+    "rating": 5,
+    "text": "good",
+    "date": "2026-11-22T16:33:22",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.88",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "effc6b78-24a0-438d-8c33-6c07758d6940",
+    "rating": 1,
+    "text": "fraud app,",
+    "date": "2026-11-22T15:25:43",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "d63ecccb-3baf-4413-9aef-a4e544ef7853",
+    "rating": 5,
+    "text": "happy \ud83d\ude0a",
+    "date": "2026-11-22T14:08:14",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "4cdaa93b-3130-4cca-a446-3a4ba44c3bd1",
+    "rating": 5,
+    "text": "good",
+    "date": "2026-11-22T13:21:35",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "986c82c1-d73c-46dc-9fcb-7fbc884e355c",
+    "rating": 2,
+    "text": "EPF balance doesn't auto refresh",
+    "date": "2026-11-22T13:05:51",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "fe6a6839-3050-4451-b73b-94f48e9ec473",
+    "rating": 5,
+    "text": "Awesome app! I have been using the ind money app for a while now, and it has made managing my finances exceptionally smooth. The user interface is clean, making it very easy to track active loans, check EMI schedules, and make payments without any hassle. I especially like the real-time updates and integrated tools like the EMI calculators. Transactions are secure, and the app performs reliably. Highly recommended for anyone looking for an all-in-one digital financial companion",
+    "date": "2026-11-22T09:38:52",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "3b2ea5d5-812c-4842-ad58-51d099bf77d7",
+    "rating": 5,
+    "text": "The app is Excellent Trading Platform \ud83d\ude4f I hope that in the future, you will launch your trading app in India on a more full-fledged scale. At present, there are occasional minor issues while making payments. It would be great if the payment process could be made smoother, faster, and more reliable. I would also like to request a Dark Theme option in the app. Additionally, it would be very useful if the app could work smoothly even with low bandwidth or slow internet, perhaps through",
+    "date": "2026-11-22T09:34:26",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "7db59f7e-3917-42de-a3b4-3a339525d389",
+    "rating": 3,
+    "text": "nice",
+    "date": "2026-11-22T09:19:28",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "737a96b9-c192-49fd-aaf8-6bf496f1a328",
+    "rating": 4,
+    "text": "\ud83d\udc96",
+    "date": "2026-11-22T08:53:49",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.88",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "a90546af-ddf4-4384-ad1b-cfff43471ff7",
+    "rating": 5,
+    "text": "such a nice app for trading in a easy way",
+    "date": "2026-11-22T08:24:02",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "cdc70cf7-74c0-45c0-a0d5-9edb5f6c7a85",
+    "rating": 5,
+    "text": "The overall interface of INDmoney is good, though active traders could benefit from a more powerful and user-friendly design. Please consider introducing Scalping Mode, including real-time prices, detailed charts, quick Buy/Sell options, instant order execution, stop-loss, target settings, and live profit and loss tracking. A faster and more flexible trading setup would improve the experience for intraday traders and scalpers. It would be great to see this in upcoming updates!",
+    "date": "2026-11-22T06:59:51",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.84",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "b636bdfa-4934-420b-b604-3d34a5ac46fd",
+    "rating": 5,
+    "text": "good",
+    "date": "2026-11-22T06:51:32",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "cf3310b7-dffb-44e9-aca5-aca1d4f70d46",
+    "rating": 5,
+    "text": "excellent app easy to use",
+    "date": "2026-11-22T02:21:30",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "41e1d3ed-a663-4f62-9732-4a4e65b2038c",
+    "rating": 4,
+    "text": "supar se bhi upar",
+    "date": "2026-11-22T00:38:46",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "1895e7b3-e47c-4ec3-a7df-087d867ebb25",
+    "rating": 1,
+    "text": "time pass ,",
+    "date": "2026-11-21T17:27:41",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "f1e60f36-5724-49f9-ab4f-0c72d2395027",
+    "rating": 5,
+    "text": "I have just set up my INDmoney account for investment, and the overall experience was excellent. A special thanks to Mr. Rishab for his timely support and clear guidance, which made the entire process smooth, easy, and accurate. I truly appreciate his assistance.",
+    "date": "2026-11-21T11:33:29",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "3914edd1-1e5e-4be4-baa5-ab9551d4b705",
+    "rating": 1,
+    "text": "Dear INDmoney Support Team, I am facing an issue with my Mutual Fund Portfolio in the INDmoney app. Loan advertisements keep appearing repeatedly whenever I access my portfolio. I do not want to see loan advertisements in my investment portfolio. Please remove these unwanted advertisements and resolve this issue as soon as possible. Thank you \ud83d\ude4f\ud83d\ude4f",
+    "date": "2026-11-21T11:22:26",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "40786be7-8c93-43f3-a8c8-ee657918957c",
+    "rating": 5,
+    "text": "I love using this app, but the constant syncing used to make even simple tasks frustrating\ud83d\udcae. Whenever I opened the app, started or stopped something, or edited an entry, synchronization could interrupt everything and leave the screen completely unresponsive. There was always another delay to deal with, especially when stopping an entry, which sometimes took several seconds and recorded extra time. Now the app feels noticeably quicker, downloads are faster, and stability has improved so much.",
+    "date": "2026-11-21T11:13:57",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "f65cbf9e-1a8d-4324-b839-723d38016325",
+    "rating": 5,
+    "text": "Great app for investment.",
+    "date": "2026-11-21T06:55:51",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "17ba4a7a-2789-4b04-beae-f5497ac0185c",
+    "rating": 4,
+    "text": "good",
+    "date": "2026-11-21T04:43:52",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "3a07db65-b94e-46d3-82bf-d9c9c2832e7f",
+    "rating": 5,
+    "text": "good \ud83d\udc4d",
+    "date": "2026-11-21T04:07:33",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "d6915b5a-79ba-4fd2-9122-39eaf293d240",
+    "rating": 1,
+    "text": "unable to delete my account",
+    "date": "2026-11-21T03:06:37",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "a05168aa-9bf8-407c-8712-a97b9e550f8e",
+    "rating": 5,
+    "text": "original hai kyah",
+    "date": "2026-11-21T02:09:41",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "9242fcaa-7b8e-4953-90c1-450079657010",
+    "rating": 5,
+    "text": "user friendly and quick",
+    "date": "2026-11-20T22:13:16",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "86cc430a-f4d0-46be-9fe1-25e84ba3b603",
+    "rating": 5,
+    "text": "great app",
+    "date": "2026-11-20T19:19:21",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "e773a6ce-40aa-4dc9-b6c8-a4b3345d7e33",
+    "rating": 5,
+    "text": "very useful app",
+    "date": "2026-11-20T16:34:46",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "29937432-bcb1-41d1-90bb-5d594592e98f",
+    "rating": 4,
+    "text": "good opportunity for investers",
+    "date": "2026-11-20T16:32:21",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "5179275b-7ecc-4d9b-b3e1-2b701e7e2627",
+    "rating": 1,
+    "text": "such a scam app... i deposited 4k 3 days back and still now i couldn't withdraw the amount when i tried customer care they are saying kyc need to be finished...and it will take 3 days. its already been 3 days and now they want to extend the date i ...guys use some other app....this is such a scam app .... day 2 yesterday they said either my demat account will be created on 21st or i will get full refund and now now say not 21st but only at 23rd",
+    "date": "2026-11-20T09:08:08",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "8a8c3dcd-71f3-4bb7-b1c9-854bc20b5b76",
+    "rating": 5,
+    "text": "I would like to sincerely appreciate the INDmoney support team for their prompt action and assistance in resolving my issue. Initially, I was disappointed due to the delay and lack of communication regarding my complaint. However, after raising the issue and following up with your team, my concern was addressed much faster. I truly appreciate the team's efforts, responsiveness, and the improvement in handling my complaint. Thank you for taking my concern seriously and helping resolve",
+    "date": "2026-11-20T07:45:09",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "e8c3fa0a-2fe9-40c0-84d1-7a652c04b737",
+    "rating": 4,
+    "text": "easy to learn and trade",
+    "date": "2026-11-20T06:27:03",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "eb2f9e3f-630b-4069-bcae-e2d9768a87a3",
+    "rating": 1,
+    "text": "poor customer service.",
+    "date": "2026-11-20T02:30:51",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "c83e9e6c-5b91-4526-9be4-3a2ee7c2d72b",
+    "rating": 5,
+    "text": "I have just started using the app, as a first time user, the initial registration was difficult for me but my Registration Manager Risabh Mishra really helped me setup the account smoothly. He went extra step to reach out to me and guide me step by step on call. Thanks to the team.",
+    "date": "2026-11-19T18:32:29",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "8f86d3ee-77c0-48a8-bd56-7ea820659d26",
+    "rating": 1,
+    "text": "I am facing a serious issue with your application. Whenever I experience a network problem, the application starts showing an incorrect loss. Once the network connection is restored, the displayed loss automatically changes. For example, when I close the application and reopen it, the loss amount sometimes changes again. This issue does not happen every time, but I have noticed it several times. I have also observed that when I switch to another application and check the chart, I can see diff",
+    "date": "2026-11-19T18:04:07",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "ce437a95-5a15-4dde-b330-635612aa48e4",
+    "rating": 1,
+    "text": "incorrect network calculation",
+    "date": "2026-11-19T17:32:37",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.7",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "625dc0c5-4e79-437e-bafb-d7f81abce072",
+    "rating": 5,
+    "text": "Best",
+    "date": "2026-11-19T17:18:19",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.92",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "8cb1d364-af91-4e15-b423-1ac84d76d466",
+    "rating": 1,
+    "text": "Wast app time wast",
+    "date": "2026-11-19T14:36:55",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "5126b590-4582-41fb-822e-0fbef967dde1",
+    "rating": 4,
+    "text": "good support",
+    "date": "2026-11-19T13:08:47",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "c7ad1927-5cbb-4c4d-b09c-640d0737277f",
+    "rating": 4,
+    "text": "good",
+    "date": "2026-11-19T12:39:55",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "2e05a966-1bf2-466f-8137-5067a077dfd0",
+    "rating": 1,
+    "text": "zero rating,not happy with recent changes in my funds,not showing whether my funds are under direct or regular, I have two funds with same folio and same amount,unable to understand which plan is that, i wanted to sold other plan but sold it other,was a fan of this app not now ,have stopped my 30k sip and moving to groww now",
+    "date": "2026-11-19T11:49:37",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "36c6a79f-e69a-4628-8acd-5783a7919510",
+    "rating": 5,
+    "text": "Great app for easy analysis to invest.",
+    "date": "2026-11-19T05:37:22",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "eb96cfdc-4df6-4fa3-88e3-802ca41d904e",
+    "rating": 1,
+    "text": "my chart is frozen and not showing live price in help section I have done a complaint regarding this matter but after that also it's not working",
+    "date": "2026-11-19T04:50:04",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "11b4a4c0-724c-4255-99fc-0137cda0678f",
+    "rating": 5,
+    "text": "super \ud83d\udc4d\ud83c\udffb",
+    "date": "2026-11-19T03:36:57",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "a2a3adc0-6d5c-4dd2-af3e-259f01dbae40",
+    "rating": 5,
+    "text": "jyada tax leta hai",
+    "date": "2026-11-19T02:04:58",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "c0b39628-d66a-4fb7-93f6-61db5b42643c",
+    "rating": 1,
+    "text": "The digital asset section is present but it is not tracking them correctly. How can we track our networth if the app does not support every asset possible?",
+    "date": "2026-11-18T16:19:12",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "f815240e-f8c8-4ab1-bc33-c49ccccc1da9",
+    "rating": 1,
+    "text": "The idea was good to have all asset classes investment in one place. But still it fails to provide complete networth. FD tracking is pathetic, does not list all my FD/RD. The EPFO passbook downloaded from epfo official website is not recognised by the app. I have 2 Bonds in my portfolio and only 1 is tacked though I have given email tracking permission multiplenl times. So, a good but failed effort. I still have to rely on other apps for networth information.",
+    "date": "2026-11-18T16:04:17",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "d37e8be1-3121-4c8e-afe7-26ea8b8d7269",
+    "rating": 3,
+    "text": "Last version was better, now I cannot access or check the stocks chart levels quickly by tapping on holdings on US etfs, please stop trying to make it fancy or complicated and give the tap feature on stock holdings again so we can see current stock fast and make quick trade calls, I can't go to the search all the time. Also in notification, read all notification option has been removed, it's all cluttery now, please give all the options back like before... don't make it complicated.",
+    "date": "2026-11-18T15:52:08",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "e7690bd7-63be-4ea8-bf89-3a51d7ea6fda",
+    "rating": 4,
+    "text": "indMoney has some really nice features compared to other apps out there for US investing like extended day trading. the money remittance is also good specially from HDFC (slightly better rates).",
+    "date": "2026-11-18T14:07:27",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "7926749a-f7d2-48f5-b100-889a9a620b6d",
+    "rating": 5,
+    "text": "I really enjoy the app, but syncing used to occur almost every time you opened it, started, stopped, or modified an entry, which was quite frustrating. The app would become completely unresponsive until synchronization was finished. Now downloads are much quicker, and the overall performance is faster and more reliable. Previously, every action came with an unnecessary delay. Even stopping an entry could take several seconds, causing additional time to be recorded.",
+    "date": "2026-11-18T13:54:53",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.8",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "9cb53ec0-8cb6-4dd9-9477-0306aabd056e",
+    "rating": 5,
+    "text": "Easy to login, easy to open account and easy to account close",
+    "date": "2026-11-18T12:40:40",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "1cd603a0-3671-430e-aa01-8621fab8e8b3",
+    "rating": 4,
+    "text": "otp nhi aata bekar h",
+    "date": "2026-11-18T10:31:41",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "11b28d24-9951-41dd-a44e-0c70d0161abb",
+    "rating": 1,
+    "text": "I have withdrawn the amount in USD the amount not credited to my account and they claim that I get the money. Poor customer service there is no Customer care Number to connect them.",
+    "date": "2026-11-18T10:21:11",
+    "userName": "[REDACTED]",
+    "appVersion": null,
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "8857a845-837b-44da-a3f0-3b3939ce094e",
+    "rating": 5,
+    "text": "op Bhai \ud83d\udcb8\ud83d\udcb8\ud83d\udcb8\ud83d\udcb8",
+    "date": "2026-11-18T09:18:06",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.98",
+    "appId": "in.indwealth"
+  },
+  {
+    "reviewId": "33dc4c2d-d66c-4403-8322-4dcefc0a599d",
+    "rating": 5,
+    "text": "good",
+    "date": "2026-11-18T08:28:39",
+    "userName": "[REDACTED]",
+    "appVersion": "9.9.92",
+    "appId": "in.indwealth"
+  }
+]

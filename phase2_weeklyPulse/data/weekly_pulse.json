@@ -1,184 +1,188 @@
 {
-  "generated_at": "2026-11-21T12:55:18Z",
-  "reviews_source": "/home/runner/work/investor-ops-intelligence-suite/investor-ops-intelligence-suite/data/reviews/2026-11-21.json",
+  "generated_at": "2026-11-28T13:28:11Z",
+  "reviews_source": "/home/runner/work/investor-ops-intelligence-suite/investor-ops-intelligence-suite/data/reviews/2026-11-28.json",
   "raw_reviews_processed": 100,
   "top_themes": [
     {
       "theme": "Support & Service",
       "confidence": 0.77,
-      "mention_count": 15,
-      "sentiment_score": -0.051
+      "mention_count": 17,
+      "sentiment_score": 0.057
     },
     {
       "theme": "Feature Requests",
       "confidence": 0.76,
-      "mention_count": 14,
-      "sentiment_score": 0.48
+      "mention_count": 16,
+      "sentiment_score": 0.381
     },
     {
       "theme": "Performance & Stability",
-      "confidence": 0.67,
-      "mention_count": 6,
-      "sentiment_score": 0.643
+      "confidence": 0.69,
+      "mention_count": 9,
+      "sentiment_score": 0.079
     }
   ],
-  "sentiment_score": 0.357,
+  "sentiment_score": 0.172,
   "action_ideas": [
     "Strengthen support workflow with faster first-response SLA and clearer escalation.",
     "Review top requested UX features and schedule at least one quick-win release.",
     "Ship performance hotfixes and monitor crash/latency regressions daily."
   ],
   "word_count": 59,
-  "summary": "This week\u2019s customer pulse highlights Support & Service (15 mentions), Feature Requests (14 mentions), Performance & Stability (6 mentions). Overall sentiment score is 0.357. Recommended actions: 1) Strengthen support workflow with faster first-response SLA and clearer escalation. 2) Review top requested UX features and schedule at least one quick-win release. 3) Ship performance hotfixes and monitor crash/latency regressions daily.",
+  "summary": "This week\u2019s customer pulse highlights Support & Service (17 mentions), Feature Requests (16 mentions), Performance & Stability (9 mentions). Overall sentiment score is 0.172. Recommended actions: 1) Strengthen support workflow with faster first-response SLA and clearer escalation. 2) Review top requested UX features and schedule at least one quick-win release. 3) Ship performance hotfixes and monitor crash/latency regressions daily.",
   "analytics": {
     "theme_distribution": [
       {
         "theme": "Support & Service",
-        "count": 15,
-        "percentage": 42.86
+        "count": 17,
+        "percentage": 40.48
       },
       {
         "theme": "Feature Requests",
-        "count": 14,
-        "percentage": 40.0
+        "count": 16,
+        "percentage": 38.1
       },
       {
         "theme": "Performance & Stability",
-        "count": 6,
-        "percentage": 17.14
+        "count": 9,
+        "percentage": 21.43
       }
     ],
     "sentiment_trends": [
       {
-        "date": "2026-11-12",
-        "score": 0.5
-      },
-      {
-        "date": "2026-11-13",
-        "score": 0.812
-      },
-      {
-        "date": "2026-11-14",
-        "score": 0.422
-      },
-      {
-        "date": "2026-11-15",
-        "score": 0.937
-      },
-      {
-        "date": "2026-11-16",
-        "score": 0.322
-      },
-      {
-        "date": "2026-11-17",
-        "score": 0.698
-      },
-      {
         "date": "2026-11-18",
-        "score": 0.492
+        "score": 0.236
       },
       {
         "date": "2026-11-19",
-        "score": 0.141
+        "score": 0.103
       },
       {
         "date": "2026-11-20",
-        "score": -0.125
+        "score": 0.39
+      },
+      {
+        "date": "2026-11-21",
+        "score": 0.291
+      },
+      {
+        "date": "2026-11-22",
+        "score": 0.616
+      },
+      {
+        "date": "2026-11-23",
+        "score": 0.354
+      },
+      {
+        "date": "2026-11-24",
+        "score": 1.0
+      },
+      {
+        "date": "2026-11-25",
+        "score": 0.778
+      },
+      {
+        "date": "2026-11-26",
+        "score": 0.286
+      },
+      {
+        "date": "2026-11-27",
+        "score": 0.225
       }
     ],
     "mention_volume": [
       {
         "theme": "Support & Service",
-        "count": 15
+        "count": 17
       },
       {
         "theme": "Feature Requests",
-        "count": 14
+        "count": 16
       },
       {
         "theme": "Performance & Stability",
-        "count": 6
+        "count": 9
       }
     ],
     "keywords": [
       {
         "word": "good",
-        "frequency": 34
+        "frequency": 29
       },
       {
         "word": "not",
-        "frequency": 21
+        "frequency": 17
+      },
+      {
+        "word": "but",
+        "frequency": 15
       },
       {
         "word": "have",
         "frequency": 15
       },
       {
-        "word": "but",
+        "word": "was",
         "frequency": 14
       },
       {
-        "word": "account",
-        "frequency": 12
+        "word": "now",
+        "frequency": 13
       },
       {
         "word": "time",
         "frequency": 12
       },
       {
-        "word": "now",
+        "word": "hai",
         "frequency": 11
-      },
-      {
-        "word": "was",
-        "frequency": 11
-      },
-      {
-        "word": "are",
-        "frequency": 9
       },
       {
         "word": "all",
+        "frequency": 10
+      },
+      {
+        "word": "very",
+        "frequency": 9
+      },
+      {
+        "word": "support",
         "frequency": 9
       },
       {
         "word": "would",
-        "frequency": 8
+        "frequency": 9
       },
       {
-        "word": "also",
-        "frequency": 8
-      },
-      {
-        "word": "option",
-        "frequency": 8
-      },
-      {
-        "word": "great",
-        "frequency": 8
-      },
-      {
-        "word": "other",
-        "frequency": 7
-      },
-      {
-        "word": "support",
-        "frequency": 7
-      },
-      {
-        "word": "issue",
-        "frequency": 7
+        "word": "account",
+        "frequency": 9
       },
       {
         "word": "easy",
-        "frequency": 7
+        "frequency": 9
       },
       {
-        "word": "best",
-        "frequency": 7
+        "word": "which",
+        "frequency": 8
+      },
+      {
+        "word": "are",
+        "frequency": 8
+      },
+      {
+        "word": "issue",
+        "frequency": 8
+      },
+      {
+        "word": "make",
+        "frequency": 8
       },
       {
         "word": "more",
+        "frequency": 8
+      },
+      {
+        "word": "money",
         "frequency": 7
       }
     ]
