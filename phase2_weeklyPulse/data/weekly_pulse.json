@@ -1,81 +1,57 @@
 {
-  "generated_at": "2026-12-05T13:38:46Z",
-  "reviews_source": "/home/runner/work/investor-ops-intelligence-suite/investor-ops-intelligence-suite/data/reviews/2026-12-05.json",
+  "generated_at": "2026-12-12T19:58:05Z",
+  "reviews_source": "/home/runner/work/investor-ops-intelligence-suite/investor-ops-intelligence-suite/data/reviews/2026-12-12.json",
   "raw_reviews_processed": 100,
   "top_themes": [
     {
       "theme": "Feature Requests",
-      "confidence": 0.79,
-      "mention_count": 15,
-      "sentiment_score": -0.009
-    },
-    {
-      "theme": "Performance & Stability",
-      "confidence": 0.71,
-      "mention_count": 8,
-      "sentiment_score": -0.316
+      "confidence": 0.78,
+      "mention_count": 11,
+      "sentiment_score": 0.193
     },
     {
       "theme": "Support & Service",
-      "confidence": 0.71,
+      "confidence": 0.74,
       "mention_count": 8,
-      "sentiment_score": -0.095
+      "sentiment_score": 0.188
+    },
+    {
+      "theme": "Fee Transparency",
+      "confidence": 0.69,
+      "mention_count": 5,
+      "sentiment_score": 0.3
     }
   ],
-  "sentiment_score": -0.14,
+  "sentiment_score": 0.227,
   "action_ideas": [
     "Review top requested UX features and schedule at least one quick-win release.",
-    "Ship performance hotfixes and monitor crash/latency regressions daily.",
-    "Strengthen support workflow with faster first-response SLA and clearer escalation."
+    "Strengthen support workflow with faster first-response SLA and clearer escalation.",
+    "Publish a fee transparency panel for brokerage/MTF/charges before order confirm."
   ],
-  "word_count": 59,
-  "summary": "This week\u2019s customer pulse highlights Feature Requests (15 mentions), Performance & Stability (8 mentions), Support & Service (8 mentions). Overall sentiment score is -0.14. Recommended actions: 1) Review top requested UX features and schedule at least one quick-win release. 2) Ship performance hotfixes and monitor crash/latency regressions daily. 3) Strengthen support workflow with faster first-response SLA and clearer escalation.",
+  "word_count": 60,
+  "summary": "This week\u2019s customer pulse highlights Feature Requests (11 mentions), Support & Service (8 mentions), Fee Transparency (5 mentions). Overall sentiment score is 0.227. Recommended actions: 1) Review top requested UX features and schedule at least one quick-win release. 2) Strengthen support workflow with faster first-response SLA and clearer escalation. 3) Publish a fee transparency panel for brokerage/MTF/charges before order confirm.",
   "analytics": {
     "theme_distribution": [
       {
         "theme": "Feature Requests",
-        "count": 15,
-        "percentage": 48.39
-      },
-      {
-        "theme": "Performance & Stability",
-        "count": 8,
-        "percentage": 25.81
+        "count": 11,
+        "percentage": 45.83
       },
       {
         "theme": "Support & Service",
         "count": 8,
-        "percentage": 25.81
+        "percentage": 33.33
+      },
+      {
+        "theme": "Fee Transparency",
+        "count": 5,
+        "percentage": 20.83
       }
     ],
     "sentiment_trends": [
       {
-        "date": "2026-11-25",
-        "score": 0.778
-      },
-      {
-        "date": "2026-11-26",
-        "score": 0.405
-      },
-      {
-        "date": "2026-11-27",
-        "score": 0.371
-      },
-      {
-        "date": "2026-11-28",
-        "score": 0.017
-      },
-      {
-        "date": "2026-11-29",
-        "score": 0.476
-      },
-      {
-        "date": "2026-11-30",
-        "score": 0.151
-      },
-      {
         "date": "2026-12-01",
-        "score": 0.234
+        "score": -0.076
       },
       {
         "date": "2026-12-02",
@@ -83,107 +59,135 @@
       },
       {
         "date": "2026-12-03",
-        "score": 0.586
+        "score": 0.662
       },
       {
         "date": "2026-12-04",
-        "score": -0.69
+        "score": 0.265
+      },
+      {
+        "date": "2026-12-05",
+        "score": 0.603
+      },
+      {
+        "date": "2026-12-06",
+        "score": 0.333
+      },
+      {
+        "date": "2026-12-07",
+        "score": 0.714
+      },
+      {
+        "date": "2026-12-08",
+        "score": 0.45
+      },
+      {
+        "date": "2026-12-09",
+        "score": 0.833
+      },
+      {
+        "date": "2026-12-10",
+        "score": 0.515
+      },
+      {
+        "date": "2026-12-11",
+        "score": 0.189
       }
     ],
     "mention_volume": [
       {
         "theme": "Feature Requests",
-        "count": 15
-      },
-      {
-        "theme": "Performance & Stability",
-        "count": 8
+        "count": 11
       },
       {
         "theme": "Support & Service",
         "count": 8
+      },
+      {
+        "theme": "Fee Transparency",
+        "count": 5
       }
     ],
     "keywords": [
       {
         "word": "good",
-        "frequency": 36
+        "frequency": 30
       },
       {
-        "word": "but",
-        "frequency": 15
+        "word": "very",
+        "frequency": 24
       },
       {
         "word": "not",
         "frequency": 15
       },
       {
-        "word": "very",
-        "frequency": 14
+        "word": "are",
+        "frequency": 12
+      },
+      {
+        "word": "nice",
+        "frequency": 12
+      },
+      {
+        "word": "money",
+        "frequency": 11
       },
       {
         "word": "have",
         "frequency": 11
       },
       {
-        "word": "hai",
-        "frequency": 11
+        "word": "trading",
+        "frequency": 9
+      },
+      {
+        "word": "experience",
+        "frequency": 8
+      },
+      {
+        "word": "but",
+        "frequency": 7
       },
       {
         "word": "from",
-        "frequency": 10
+        "frequency": 7
       },
       {
-        "word": "option",
-        "frequency": 10
+        "word": "after",
+        "frequency": 6
       },
       {
-        "word": "nice",
-        "frequency": 9
+        "word": "been",
+        "frequency": 6
+      },
+      {
+        "word": "best",
+        "frequency": 6
+      },
+      {
+        "word": "really",
+        "frequency": 6
+      },
+      {
+        "word": "using",
+        "frequency": 6
       },
       {
         "word": "days",
-        "frequency": 9
-      },
-      {
-        "word": "update",
-        "frequency": 9
-      },
-      {
-        "word": "your",
-        "frequency": 8
-      },
-      {
-        "word": "market",
-        "frequency": 8
-      },
-      {
-        "word": "all",
-        "frequency": 7
-      },
-      {
-        "word": "money",
-        "frequency": 7
-      },
-      {
-        "word": "even",
-        "frequency": 7
-      },
-      {
-        "word": "which",
-        "frequency": 7
-      },
-      {
-        "word": "need",
-        "frequency": 7
-      },
-      {
-        "word": "other",
-        "frequency": 7
-      },
-      {
-        "word": "also",
         "frequency": 6
+      },
+      {
+        "word": "option",
+        "frequency": 6
+      },
+      {
+        "word": "smooth",
+        "frequency": 5
+      },
+      {
+        "word": "interface",
+        "frequency": 5
       }
     ]
   }
